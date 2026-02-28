@@ -1,0 +1,15 @@
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.AssemblyInfoInputs.cache
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.AssemblyInfo.cs
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.csproj.CoreCompileInputs.cache
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.sourcelink.json
+/mnt/d/csharpTest/PhoneShop/bin/Debug/net10.0/PhoneShop
+/mnt/d/csharpTest/PhoneShop/bin/Debug/net10.0/PhoneShop.deps.json
+/mnt/d/csharpTest/PhoneShop/bin/Debug/net10.0/PhoneShop.runtimeconfig.json
+/mnt/d/csharpTest/PhoneShop/bin/Debug/net10.0/PhoneShop.dll
+/mnt/d/csharpTest/PhoneShop/bin/Debug/net10.0/PhoneShop.pdb
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.dll
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/refint/PhoneShop.dll
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.pdb
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/PhoneShop.genruntimeconfig.cache
+/mnt/d/csharpTest/PhoneShop/obj/Debug/net10.0/ref/PhoneShop.dll
